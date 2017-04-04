@@ -2,7 +2,7 @@
 * List docker system information `docker system info`, `docker info`
 * List all nodes `docker-machine ls`
 * List all nodes in a swarm `docker node ls`
-* docker node inspect ` docker node inspect self --pretty` 
+* docker node inspect (find node labels, role, volume info) ` docker node inspect self --pretty` 
 * Find IP address of a node in a cluster: `docker-machine inspect prod-node-1`
 * List services running on a node.
     * `eval $(docker-machine env prod-node-1)`
