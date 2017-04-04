@@ -4,6 +4,7 @@
 * Motivated by the opportunity to use docker for something real. 
 
 ## Todo
+* Draw a architecture diagram from @g-sal
 * Add deploy labels to Alexandras work so it registers with the proxy.
 * Update notes on how to "suspend" the clusters so you can boot down and boot back up later on. 
  
