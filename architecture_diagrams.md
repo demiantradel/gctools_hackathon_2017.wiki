@@ -1,5 +1,5 @@
 # How to get the information needed to draw the architecture
-* List docker system information `docker system info`
+* List docker system information `docker system info`, `docker info`
 * List all nodes `docker-machine ls`
 * List all nodes in a swarm `docker node ls`
 * docker node inspect ` docker node inspect self --pretty` 
