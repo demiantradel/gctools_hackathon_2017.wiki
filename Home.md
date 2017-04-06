@@ -3,7 +3,7 @@
 
 # Vision
 
-The rapid development of secure and high-availability software by turning the delivery process into a utility.
+The rapid development of secure and high-availability software by turning the delivery process into an automated utility.
 
 # Goal
 
