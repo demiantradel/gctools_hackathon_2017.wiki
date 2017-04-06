@@ -45,4 +45,4 @@ Automating the delivery pipeline enables a wide range of benefits that reduces w
 * Rather than repairing servers or environments, they can be destroyed and a new ones spawned automatically
 * Security reviews occur before code goes to production, are systematic, more comprehensive and more reliable
 * The quality of the software improves over its life as more automated tests are added to the delivery pipeline as bugs are discovered
-* The history of the code builds, test results, and deployments help fulfill audit requirements. 
+* The captured history of the code builds, test results, and deployments help fulfill audit requirements. 
